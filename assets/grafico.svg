@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" font-family="sans-serif">
+<rect width="900" height="620" fill="#0b1020"/>
+<text x="40" y="46" fill="#e8ecf8" font-size="24" font-weight="bold">Star chart — lat -23.55, 2026-12-18 1h UTC</text>
+<text x="40" y="74" fill="#9aa7c7" font-size="16">LST 3.67h · 11 bright stars above horizon · zenith centre, north up</text>
+<circle cx="450" cy="320" r="240.0" fill="none" stroke="#facc15" stroke-opacity="0.45" stroke-width="2"/>
+<circle cx="450" cy="320" r="160.0" fill="none" stroke="#facc15" stroke-opacity="0.45" stroke-width="2"/>
+<circle cx="450" cy="320" r="80.0" fill="none" stroke="#facc15" stroke-opacity="0.45" stroke-width="2"/>
+<text x="450" y="70" fill="#facc15" font-size="18" font-weight="bold" text-anchor="middle">N</text>
+<text x="450" y="586" fill="#facc15" font-size="18" font-weight="bold" text-anchor="middle">S</text>
+<text x="704" y="326" fill="#facc15" font-size="18" font-weight="bold">E</text>
+<text x="180" y="326" fill="#facc15" font-size="18" font-weight="bold">W</text>
+<circle cx="512.4" cy="284.0" r="6.7" fill="#fef9c3"/>
+<text x="522.4" y="288.0" fill="#fde68a" font-size="14">Rigel</text>
+<circle cx="404.4" cy="416.0" r="6.0" fill="#fef9c3"/>
+<text x="414.4" y="420.0" fill="#fde68a" font-size="14">Achernar</text>
+<circle cx="488.4" cy="214.4" r="5.1" fill="#fef9c3"/>
+<text x="498.4" y="218.4" fill="#fde68a" font-size="14">Aldebaran</text>
+<circle cx="517.2" cy="411.2" r="8.6" fill="#fef9c3"/>
+<text x="527.2" y="415.2" fill="#fde68a" font-size="14">Canopus</text>
+<circle cx="567.6" cy="320.0" r="10.2" fill="#fef9c3"/>
+<text x="577.6" y="324.0" fill="#fde68a" font-size="14">Sirius</text>
+<circle cx="543.6" cy="243.2" r="6.1" fill="#fef9c3"/>
+<text x="553.6" y="247.2" fill="#fde68a" font-size="14">Betelgeuse</text>
+<circle cx="296.4" cy="382.4" r="4.4" fill="#fef9c3"/>
+<text x="306.4" y="386.4" fill="#fde68a" font-size="14">Fomalhaut</text>
+<circle cx="615.6" cy="264.8" r="6.3" fill="#fef9c3"/>
+<text x="625.6" y="268.8" fill="#fde68a" font-size="14">Procyon</text>
+<circle cx="507.6" cy="135.2" r="6.8" fill="#fef9c3"/>
+<text x="517.6" y="139.2" fill="#fde68a" font-size="14">Capella</text>
+<circle cx="615.6" cy="192.8" r="4.5" fill="#fef9c3"/>
+<text x="625.6" y="196.8" fill="#fde68a" font-size="14">Pollux</text>
+<circle cx="526.8" cy="533.6" r="5.3" fill="#fef9c3"/>
+<text x="536.8" y="537.6" fill="#fde68a" font-size="14">Acrux</text>
+</svg>
